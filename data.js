@@ -1,6 +1,7 @@
 // Acupoint data for the study site.
 // Locations follow the WHO Standard Acupuncture Point Locations (2008) wording where possible.
 // Depths are typical textbook ranges; facial cosmetic practice usually needles shallower.
+// lab (optional): [textX, textY, anchor, labelOnRightCopy, leaderEndX, leaderEndY].
 // x/y are positions on the face diagram (viewBox 0 0 300 420), viewer's-left side; bilateral points are mirrored.
 
 window.REGIONS = [
@@ -49,7 +50,7 @@ window.POINTS = [
     caution: "Superficial temporal vessels run nearby. Palpate for a pulse and needle away from it."
   },
   {
-    code: "EX-HN5", pinyin: "Taiyang", english: "Supreme Yang", region: "forehead", bilateral: true, x: 80, y: 150,
+    code: "EX-HN5", pinyin: "Taiyang", english: "Supreme Yang", region: "forehead", bilateral: true, x: 80, y: 150, lab: [44, 141.5, "end", 0, 46, 138],
     loc: "In the temple region, in the depression about one finger-breadth posterior to the midpoint between the lateral end of the eyebrow and the outer canthus.",
     landmark: "Find the soft hollow at the temple, behind the outer corner of the eye and brow.",
     fn: "Clears heat, relieves pain and brightens the eyes. Used for temple tension, crow's feet at their outer edge and tired-looking eyes.",
@@ -87,7 +88,7 @@ window.POINTS = [
     caution: "Bruises easily. Gentle insertion only; moxibustion is traditionally avoided here."
   },
   {
-    code: "GB1", pinyin: "Tongziliao", english: "Pupil Bone Hole", region: "eye", bilateral: true, x: 92, y: 163,
+    code: "GB1", pinyin: "Tongziliao", english: "Pupil Bone Hole", region: "eye", bilateral: true, x: 92, y: 163, lab: [44, 160.5, "end", 0, 46, 157],
     loc: "On the head, in the depression 0.5 cun lateral to the outer canthus of the eye.",
     landmark: "Just outside the outer corner of the eye, in the hollow on the lateral orbital rim.",
     fn: "Expels Wind, clears heat and brightens the eyes. A classic point for crow's feet.",
@@ -143,7 +144,7 @@ window.POINTS = [
     caution: "Angular artery runs along the side of the nose. Moxibustion is traditionally avoided."
   },
   {
-    code: "SI18", pinyin: "Quanliao", english: "Cheek Bone Hole", region: "cheek", bilateral: true, x: 98, y: 214,
+    code: "SI18", pinyin: "Quanliao", english: "Cheek Bone Hole", region: "cheek", bilateral: true, x: 98, y: 214, lab: [44, 247.5, "end", 0, 46, 244],
     loc: "On the face, inferior to the zygomatic bone, directly inferior to the outer canthus of the eye.",
     landmark: "Go straight down from the outer corner of the eye to the hollow under the cheekbone.",
     fn: "Expels Wind and relieves pain. A main lift point for the cheek and for sagging midface tissue.",
@@ -199,7 +200,7 @@ window.POINTS = [
     caution: "Palpate the facial artery and needle beside it, never into it."
   },
   {
-    code: "ST7", pinyin: "Xiaguan", english: "Below the Joint", region: "jaw", bilateral: true, x: 80, y: 186,
+    code: "ST7", pinyin: "Xiaguan", english: "Below the Joint", region: "jaw", bilateral: true, x: 80, y: 186, lab: [44, 173.5, "end", 0, 46, 170],
     loc: "On the face, in the depression between the midpoint of the inferior border of the zygomatic arch and the mandibular notch.",
     landmark: "Locate with the mouth closed: the hollow in front of the ear, under the cheekbone arch. It fills when the mouth opens.",
     fn: "Benefits the ear and teeth and relieves pain. Used for jaw tension and to release the masseter.",
@@ -208,7 +209,7 @@ window.POINTS = [
     caution: "Ask the person to keep the mouth closed while the needle is in."
   },
   {
-    code: "SI19", pinyin: "Tinggong", english: "Palace of Hearing", region: "jaw", bilateral: true, x: 68, y: 196,
+    code: "SI19", pinyin: "Tinggong", english: "Palace of Hearing", region: "jaw", bilateral: true, x: 68, y: 196, lab: [44, 195.5, "end", 0, 46, 192],
     loc: "On the face, anterior to the tragus, in the depression posterior to the condylar process of the mandible.",
     landmark: "Ask the person to open the mouth slightly. The point is in the hollow right in front of the small flap of the ear.",
     fn: "Benefits the ears and calms the mind. Used for jaw joint tension and as a frame point at the side of the face.",

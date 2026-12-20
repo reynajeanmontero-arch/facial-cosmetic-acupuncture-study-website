@@ -78,6 +78,7 @@ a{color:var(--sage)}
 .pt circle.dot{fill:var(--sage);stroke:var(--paper);stroke-width:2;transition:r .15s}
 .pt circle.hit{fill:transparent}
 .pt text{font:600 10px var(--sans);fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--face);stroke-width:3px}
+.pt line.lead{stroke:var(--slate);stroke-width:.9;opacity:.75;pointer-events:none}
 .pt:hover circle.dot,.pt:focus circle.dot,.pt.sel circle.dot{fill:var(--warn);r:7}
 .pt.dim{opacity:.22}
 .pt.quiz circle.dot{fill:var(--warn);r:8}

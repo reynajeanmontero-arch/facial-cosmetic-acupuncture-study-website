@@ -69,16 +69,17 @@ function faceSVG({ points = P, labels = true, zones = false } = {}) {
     <ellipse class="zone z-eye" data-zone="eye" cx="184" cy="155" rx="30" ry="25"/>` : "";
   const dot = (p, x) => {
     const right = x > 150, mid = !p.bilateral;
-    const [lx, ly, anchor, onRight] = p.lab || [mid ? x + 9 : x - 9, p.y + 3.5, mid ? "start" : "end", 0];
+    const [lx, ly, anchor, onRight, ex, ey] = p.lab || [mid ? x + 9 : x - 9, p.y + 3.5, mid ? "start" : "end", 0];
     const showLabel = labels && (mid || right === !!onRight);
     return `<g class="pt" data-code="${esc(p.code)}" tabindex="0" role="button" aria-label="${esc(p.code + " " + p.pinyin)}">
       <circle class="hit" cx="${x}" cy="${p.y}" r="12"/>
+      ${showLabel && ex != null ? `<line class="lead" x1="${x}" y1="${p.y}" x2="${ex}" y2="${ey}"/>` : ""}
       <circle class="dot" cx="${x}" cy="${p.y}" r="5"/>
       ${showLabel ? `<text x="${lx}" y="${ly}" text-anchor="${anchor}">${esc(p.code)}</text>` : ""}
     </g>`;
   };
   const dots = points.map(p => dot(p, p.x) + (p.bilateral ? dot(p, 300 - p.x) : "")).join("");
-  return `<svg viewBox="20 30 260 392" role="img" aria-label="Front view of a face with acupoints">
+  return `<svg viewBox="2 30 296 392" role="img" aria-label="Front view of a face with acupoints">
     <path class="skin" d="M110 330 L106 422 L194 422 L190 330 Z"/>
     <path class="feat" d="M143 374 Q150 366 157 374"/>
     ${ear}${mir(ear)}
