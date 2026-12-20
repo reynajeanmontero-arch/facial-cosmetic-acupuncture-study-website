@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facial acupuncture study</title>
+<meta name="claude:search" content="A personal study notebook for facial cosmetic acupuncture. You browse acupoint cards by facial region on an interactive face diagram, read facial zone notes and safety guidance, and test yourself with flashcards and a quiz. Calm apothecary look with an off-white page, sage and slate accents and serif headings.">
+<meta name="description" content="Personal study notes for facial cosmetic acupuncture: acupoints, facial zones, safety and a self-quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Facial Acupuncture <span>Study Notes</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#acupoints">Acupoints</a>
+      <a href="#zones">Facial zones</a>
+      <a href="#safety">Safety</a>
+      <a href="#study">Study quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section class="view" id="view-home" data-view="home">
+    <div class="wrap hero">
+      <div class="hero-text">
+        <h1>Learn the face one point at a time.</h1>
+        <p class="lede">A personal notebook for facial cosmetic acupuncture: 24 key points with WHO codes, cun landmarks, functions and needling notes, laid out by region.</p>
+        <p class="hint">Tap any point on the face to open its card.</p>
+        <div class="region-links" id="home-regions"></div>
+        <div class="cta">
+          <a class="btn primary" href="#study">Start studying</a>
+          <a class="btn" href="#safety">Read safety first</a>
+        </div>
+      </div>
+      <figure class="hero-face">
+        <div class="face" id="home-face"></div>
+        <figcaption id="home-cap">Front view · dots on both sides are bilateral points</figcaption>
+      </figure>
+    </div>
+
+    <div class="band">
+      <div class="wrap grid4" id="home-sections">
+        <a class="sec" href="#acupoints"><h3>Acupoints</h3><p>Cards for every point: code, location, function, depth and angle.</p></a>
+        <a class="sec" href="#zones"><h3>Facial zones</h3><p>Muscles, channels and common concerns for each area of the face.</p></a>
+        <a class="sec" href="#safety"><h3>Safety &amp; contraindications</h3><p>When not to treat, and the danger points around the eye and neck.</p></a>
+        <a class="sec" href="#study"><h3>Study quiz</h3><p>Flashcards and a quiz on codes, locations and the face map.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACUPOINTS -->
+  <section class="view" id="view-acupoints" data-view="acupoints" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Acupoints</h1>
+        <p class="lede">Organised by region. Select a point on the map or search by code, name or landmark.</p>
+      </div>
+      <div class="points-layout">
+        <aside class="map-col">
+          <div class="face sticky" id="points-face"></div>
+        </aside>
+        <div>
+          <div class="toolbar">
+            <div class="chips" id="region-filter" role="group" aria-label="Filter by region"></div>
+            <label class="search">
+              <span class="sr">Search points</span>
+              <input id="search" type="search" placeholder="Search ST2, Yintang, eyebrow…" autocomplete="off">
+            </label>
+          </div>
+          <div id="cards"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONES -->
+  <section class="view" id="view-zones" data-view="zones" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Facial zones</h1>
+        <p class="lede">Each area of the face has its own muscles, channels and common concerns. Knowing the zone tells you which points to reach for.</p>
+      </div>
+      <div class="zones-layout">
+        <div class="face" id="zones-face"></div>
+        <div id="zones-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section class="view" id="view-safety" data-view="safety" hidden>
+    <div class="wrap narrow">
+      <div class="page-head">
+        <h1>Safety &amp; contraindications</h1>
+        <p class="lede">Facial skin is thin, very vascular and close to the eyes. Good outcomes start with good screening and gentle, shallow technique.</p>
+      </div>
+      <div class="note">These are study notes for personal learning, not medical advice. Always follow your licensed training, local regulations and clean needle technique.</div>
+      <div id="safety-content"></div>
+    </div>
+  </section>
+
+  <!-- STUDY -->
+  <section class="view" id="view-study" data-view="study" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Study quiz</h1>
+        <p class="lede">Test yourself on point codes, locations and the face map. Your progress is saved in this browser.</p>
+      </div>
+      <div class="study-bar">
+        <div class="tabs" role="tablist">
+          <button class="tab" id="tab-cards" role="tab" data-mode="cards">Flashcards</button>
+          <button class="tab" id="tab-quiz" role="tab" data-mode="quiz">Quiz</button>
+        </div>
+        <label class="select">
+          <span>Region</span>
+          <select id="study-region"></select>
+        </label>
+      </div>
+      <div id="study-area"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Personal study notes. Point locations follow the WHO Standard Acupuncture Point Locations (2008). Depths are typical textbook ranges; cosmetic practice is usually shallower.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
